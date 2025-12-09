@@ -1,0 +1,43 @@
+# Large data files
+data/sonar_video.mp4
+data_prepared/
+data_frames/
+
+# Model weights and outputs
+models/*/train/weights/*.pt
+models/*/train/*.jpg
+models/*/train/*.png
+outputs/
+
+# Video outputs
+*.mp4
+*.avi
+!data/sonar_video.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Temporary files
+runs/
+submission_package/
