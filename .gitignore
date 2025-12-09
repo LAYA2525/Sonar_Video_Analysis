@@ -1,18 +1,19 @@
 # Large data files
-data/sonar_video.mp4
+data/
 data_prepared/
 data_frames/
+frames/
+preprocessed/
 
 # Model weights and outputs
-models/*/train/weights/*.pt
-models/*/train/*.jpg
-models/*/train/*.png
+*.pt
+models/
 outputs/
+results/
 
 # Video outputs
 *.mp4
 *.avi
-!data/sonar_video.mp4
 
 # Python
 __pycache__/
